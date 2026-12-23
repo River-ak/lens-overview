@@ -6,6 +6,15 @@
 
 <p align="center">官网 Website: <a href="https://www.akios.cn/">https://www.akios.cn/</a> · 作者 Author: <a href="https://github.com/River-ak">River-ak</a> · <a href="https://x.com/Sin9078">@Sin9078</a></p>
 
+## 🖼️ 界面截图 Screenshots
+
+![Lens reverse image search results](./e81f6582-241d-45e4-aca6-d0a98a789027.png)
+
+![Lens local library search](./9be9005b-5f2b-4ef2-a903-79361ab514db.webp)
+
+![Lens drag-and-drop upload](./4697dc8e-ac3c-424d-ae1b-428f5608aef1.png)
+
+
 
 ---
 
