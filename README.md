@@ -247,7 +247,7 @@ npm test
 ## 🗺️ 路线图 Roadmap
 
 - **接入 Grok 做图像理解**：计划接入 Grok 的视觉能力，为本地图片库增加语义标签、内容描述和自然语言搜图，与现有 CLIP 本地以图搜图互补。
-- **Grok integration (planned)**: Add Grok vision for semantic tagging, image description, and natural-language photo search, complementing the local CLIP-based reverse image search.
+- **Grok integration (in progress)**: Add Grok vision for semantic tagging, image description, and natural-language photo search, complementing the local CLIP-based reverse image search. Design + prototype: [docs/grok-integration.md](./docs/grok-integration.md) · [examples/grok-vision-tagging.ts](./examples/grok-vision-tagging.ts)
 
 ---
 
